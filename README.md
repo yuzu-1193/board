@@ -93,3 +93,18 @@
 | `audio_url` | String(255) | Nullable | 参考音源リンク（SoundCloud/YouTube等。任意） |
 | `created_at` | Timestamp | Nullable | コメント日時 |
 | `updated_at` | Timestamp | Nullable | 更新日時 |
+
+## 💻 開発環境の構築 (For Developers)
+
+本プロジェクトでは、環境構築のハードルを下げ、誰もが即座に開発に参加できるよう、Windowsネイティブの **Laravel Herd** と軽量データベースの **SQLite** を採用しています。DockerやWSLの複雑な設定は一切不要です。
+
+### 前提条件
+* [Laravel Herd](https://herd.laravel.com/windows) がインストールされていること
+* Git がインストールされていること
+
+### セットアップ手順
+
+1. **リポジトリのクローン**
+   ```bash
+   git clone https://github.com/yuzu-1193/board.git
+   cd [プロジェクトのディレクトリ名]
